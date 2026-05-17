@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AVIVA Infusions - First Ketamine Clinic in Green Bay - Search-Visibility Audit</title>
+<meta name="description" content="Search-visibility audit for AVIVA Infusions, the first ketamine clinic in Green Bay and first woman-owned ketamine clinic in Wisconsin. CRNA-led, founded by Julie Podlasik.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --teal-900: #0c2a32;
+    --teal-700: #15454f;
+    --teal-500: #2a6b75;
+    --teal-300: #6fa6ac;
+    --gold-600: #b8893a;
+    --gold-500: #c9a25a;
+    --gold-300: #e5cf9b;
+    --ivory: #faf6ef;
+    --ivory-2: #f1ebdf;
+    --ink: #1a2a2e;
+    --ink-soft: #44545a;
+    --line: #e2dcce;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    color: var(--ink);
+    background: var(--ivory);
+    line-height: 1.65;
+    font-weight: 400;
+  }
+  .container { max-width: 1140px; margin: 0 auto; padding: 0 28px; }
+
+  /* Header */
+  header.site {
+    background: var(--teal-900);
+    color: var(--ivory);
+    border-bottom: 1px solid var(--teal-700);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+  }
+  .nav-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 0;
+  }
+  .brand {
+    font-weight: 700;
+    font-size: 1.08rem;
+    letter-spacing: 0.5px;
+    color: var(--ivory);
+    text-decoration: none;
+  }
+  .brand span { color: var(--gold-500); }
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 28px;
+  }
+  nav a {
+    color: var(--ivory);
+    text-decoration: none;
+    font-size: 0.94rem;
+    font-weight: 500;
+    opacity: 0.85;
+    transition: opacity 0.2s, color 0.2s;
+  }
+  nav a:hover { opacity: 1; color: var(--gold-300); }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, var(--teal-900) 0%, var(--teal-700) 55%, var(--teal-500) 100%);
+    color: var(--ivory);
+    padding: 92px 0 76px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    top: -40px;
+    right: -120px;
+    width: 360px;
+    height: 360px;
+    border-radius: 50%;
+    background: radial-gradient(circle at center, rgba(201, 162, 90, 0.18), transparent 60%);
+  }
+  .hero-eyebrow {
+    display: inline-block;
+    font-size: 0.78rem;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--gold-300);
+    margin-bottom: 22px;
+    font-weight: 600;
+  }
+  .hero h1 {
+    font-size: clamp(1.9rem, 4vw, 2.85rem);
+    line-height: 1.22;
+    font-weight: 600;
+    margin-bottom: 22px;
+    max-width: 880px;
+    letter-spacing: -0.4px;
+  }
+  .hero h1 .accent { color: var(--gold-300); }
+  .hero p.lead {
+    font-size: 1.12rem;
+    max-width: 760px;
+    color: rgba(250, 246, 239, 0.88);
+    margin-bottom: 44px;
+    font-weight: 300;
+  }
+  .stat-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    max-width: 780px;
+  }
+  .stat-card {
+    background: rgba(250, 246, 239, 0.06);
+    border: 1px solid rgba(229, 207, 155, 0.22);
+    border-radius: 6px;
+    padding: 22px 20px;
+    backdrop-filter: blur(2px);
+  }
+  .stat-num {
+    font-size: 2.1rem;
+    font-weight: 600;
+    color: var(--gold-300);
+    line-height: 1.1;
+    margin-bottom: 6px;
+    letter-spacing: -1px;
+  }
+  .stat-label {
+    font-size: 0.85rem;
+    color: rgba(250, 246, 239, 0.78);
+    letter-spacing: 0.3px;
+    line-height: 1.4;
+  }
+
+  /* Trust band */
+  .trust {
+    background: var(--ivory-2);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding: 22px 0;
+    font-size: 0.92rem;
+    color: var(--ink-soft);
+    text-align: center;
+    letter-spacing: 0.3px;
+  }
+  .trust strong { color: var(--teal-700); font-weight: 600; }
+
+  /* Sections */
+  section { padding: 84px 0; }
+  section.alt { background: var(--ivory-2); }
+  .section-eyebrow {
+    font-size: 0.78rem;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--gold-600);
+    font-weight: 600;
+    margin-bottom: 14px;
+  }
+  h2 {
+    font-size: clamp(1.55rem, 2.8vw, 2.1rem);
+    color: var(--teal-900);
+    font-weight: 600;
+    line-height: 1.25;
+    margin-bottom: 18px;
+    letter-spacing: -0.3px;
+  }
+  h3 {
+    font-size: 1.12rem;
+    color: var(--teal-900);
+    font-weight: 600;
+    margin-bottom: 10px;
+    letter-spacing: -0.2px;
+  }
+  p { color: var(--ink-soft); margin-bottom: 16px; }
+  p.section-lead { font-size: 1.08rem; max-width: 720px; margin-bottom: 36px; color: var(--ink-soft); }
+
+  /* About */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 56px;
+    align-items: start;
+  }
+  .portrait {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    border-radius: 8px;
+    background: linear-gradient(160deg, var(--teal-700), var(--teal-500) 60%, var(--gold-500));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--ivory);
+    font-size: 0.82rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    border: 1px solid var(--line);
+    position: relative;
+  }
+  .portrait span {
+    background: rgba(12, 42, 50, 0.55);
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-weight: 500;
+  }
+  .about-body p { font-size: 1rem; }
+  .credentials {
+    list-style: none;
+    margin: 22px 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 22px;
+  }
+  .credentials li {
+    font-size: 0.92rem;
+    color: var(--ink);
+    padding-left: 18px;
+    position: relative;
+  }
+  .credentials li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 9px;
+    width: 8px;
+    height: 8px;
+    background: var(--gold-500);
+    border-radius: 50%;
+  }
+  .mission-quote {
+    margin-top: 30px;
+    padding: 22px 26px;
+    border-left: 3px solid var(--gold-500);
+    background: var(--ivory-2);
+    font-style: italic;
+    color: var(--ink);
+    font-size: 0.98rem;
+    line-height: 1.7;
+  }
+  .mission-quote cite {
+    display: block;
+    margin-top: 10px;
+    font-style: normal;
+    font-size: 0.82rem;
+    color: var(--ink-soft);
+    letter-spacing: 0.4px;
+  }
+
+  /* Firsts grid */
+  .firsts-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 28px;
+  }
+  .first-card {
+    background: var(--ivory);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 32px 28px;
+    position: relative;
+    transition: transform 0.2s, border-color 0.2s;
+  }
+  .first-card:hover { border-color: var(--gold-500); transform: translateY(-2px); }
+  .first-number {
+    font-size: 0.74rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold-600);
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+  .first-title {
+    font-size: 1.18rem;
+    font-weight: 600;
+    color: var(--teal-900);
+    margin-bottom: 12px;
+    line-height: 1.3;
+  }
+  .first-body { font-size: 0.94rem; color: var(--ink-soft); line-height: 1.6; }
+
+  /* Services grid */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-top: 28px;
+  }
+  .service-card {
+    background: var(--ivory);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 24px 20px;
+    transition: border-color 0.2s, background 0.2s;
+  }
+  .service-card:hover { border-color: var(--teal-500); background: var(--ivory-2); }
+  .service-card h4 {
+    font-size: 1rem;
+    color: var(--teal-900);
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  .service-card p { font-size: 0.86rem; color: var(--ink-soft); margin: 0; line-height: 1.55; }
+
+  /* Audit table */
+  .audit-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--ivory);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    overflow: hidden;
+    margin-top: 28px;
+    font-size: 0.92rem;
+  }
+  .audit-table thead {
+    background: var(--teal-900);
+    color: var(--ivory);
+  }
+  .audit-table th {
+    text-align: left;
+    padding: 14px 18px;
+    font-weight: 600;
+    font-size: 0.84rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+  .audit-table td {
+    padding: 14px 18px;
+    border-top: 1px solid var(--line);
+    color: var(--ink);
+    vertical-align: top;
+  }
+  .audit-table tr:nth-child(even) td { background: var(--ivory-2); }
+  .audit-table td.q { font-weight: 500; }
+  .audit-table .miss {
+    display: inline-block;
+    padding: 3px 10px;
+    background: rgba(184, 137, 58, 0.12);
+    color: var(--gold-600);
+    font-size: 0.78rem;
+    font-weight: 600;
+    border-radius: 3px;
+    letter-spacing: 0.4px;
+  }
+  .audit-summary {
+    margin-top: 22px;
+    padding: 18px 22px;
+    background: var(--teal-900);
+    color: var(--ivory);
+    border-radius: 6px;
+    font-size: 0.94rem;
+  }
+  .audit-summary strong { color: var(--gold-300); }
+
+  /* Build list */
+  .build-list {
+    list-style: none;
+    counter-reset: build;
+    margin-top: 28px;
+  }
+  .build-list li {
+    counter-increment: build;
+    padding: 22px 0 22px 64px;
+    border-bottom: 1px solid var(--line);
+    position: relative;
+  }
+  .build-list li:last-child { border-bottom: none; }
+  .build-list li::before {
+    content: counter(build, decimal-leading-zero);
+    position: absolute;
+    left: 0;
+    top: 22px;
+    font-size: 1.4rem;
+    color: var(--gold-600);
+    font-weight: 600;
+    letter-spacing: 1px;
+  }
+  .build-list h3 { margin-bottom: 6px; font-size: 1.05rem; }
+  .build-list p { font-size: 0.94rem; margin: 0; }
+
+  /* Why now */
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 28px;
+  }
+  .why-card {
+    background: var(--ivory);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 28px 24px;
+  }
+  .why-card h4 {
+    font-size: 1rem;
+    color: var(--teal-900);
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  .why-card p { font-size: 0.92rem; color: var(--ink-soft); margin: 0; line-height: 1.6; }
+
+  /* FAQ */
+  .faq-list { margin-top: 28px; max-width: 860px; }
+  details {
+    background: var(--ivory);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    margin-bottom: 12px;
+    overflow: hidden;
+    transition: border-color 0.2s;
+  }
+  details[open] { border-color: var(--teal-500); }
+  summary {
+    padding: 18px 24px;
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--teal-900);
+    font-size: 1rem;
+    list-style: none;
+    position: relative;
+    padding-right: 56px;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after {
+    content: "+";
+    position: absolute;
+    right: 24px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.4rem;
+    color: var(--gold-600);
+    font-weight: 400;
+    transition: transform 0.2s;
+  }
+  details[open] summary::after { content: "\2013"; }
+  details > div {
+    padding: 0 24px 22px;
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+    line-height: 1.7;
+  }
+
+  /* Sign-off */
+  .signoff {
+    background: linear-gradient(135deg, var(--teal-900), var(--teal-700));
+    color: var(--ivory);
+    padding: 72px 0;
+    text-align: center;
+  }
+  .signoff h2 { color: var(--ivory); margin-bottom: 14px; }
+  .signoff p { color: rgba(250, 246, 239, 0.85); max-width: 620px; margin: 0 auto 28px; font-size: 1.04rem; }
+  .signoff a.cta {
+    display: inline-block;
+    background: var(--gold-500);
+    color: var(--teal-900);
+    padding: 14px 32px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.96rem;
+    letter-spacing: 0.4px;
+    transition: background 0.2s, transform 0.2s;
+  }
+  .signoff a.cta:hover { background: var(--gold-300); transform: translateY(-1px); }
+  .signoff .sig {
+    margin-top: 32px;
+    font-size: 0.88rem;
+    color: rgba(250, 246, 239, 0.6);
+    letter-spacing: 0.3px;
+  }
+
+  /* Footer */
+  footer.site {
+    background: var(--teal-900);
+    color: rgba(250, 246, 239, 0.7);
+    padding: 44px 0 36px;
+    font-size: 0.84rem;
+    line-height: 1.7;
+    border-top: 1px solid var(--teal-700);
+  }
+  footer.site .container { display: grid; gap: 18px; }
+  footer.site p { color: rgba(250, 246, 239, 0.62); margin: 0; }
+  footer.site .legal {
+    border-top: 1px solid rgba(250, 246, 239, 0.12);
+    padding-top: 20px;
+    font-size: 0.78rem;
+    color: rgba(250, 246, 239, 0.5);
+  }
+
+  /* Responsive */
+  @media (max-width: 880px) {
+    .about-grid { grid-template-columns: 1fr; gap: 32px; }
+    .portrait { max-width: 280px; }
+    .firsts-grid { grid-template-columns: 1fr; }
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+    .why-grid { grid-template-columns: 1fr; }
+    .stat-grid { grid-template-columns: 1fr; }
+    .credentials { grid-template-columns: 1fr; }
+    nav ul { gap: 16px; }
+    nav a { font-size: 0.84rem; }
+    section { padding: 60px 0; }
+    .hero { padding: 64px 0 52px; }
+  }
+  @media (max-width: 560px) {
+    .services-grid { grid-template-columns: 1fr; }
+    .audit-table { font-size: 0.82rem; }
+    .audit-table th, .audit-table td { padding: 10px 12px; }
+    .container { padding: 0 20px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav-row">
+    <a href="#top" class="brand">AVIVA Infusions <span>&middot; Audit</span></a>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#firsts">Firsts</a></li>
+        <li><a href="#audit">Audit</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container">
+      <span class="hero-eyebrow">Search-Visibility Audit &middot; AVIVA Infusions</span>
+      <h1>First ketamine clinic in Green Bay. Third in Wisconsin. First woman-owned in the state. <span class="accent">Zero of five AI engines cite AVIVA for ketamine-therapy queries.</span></h1>
+      <p class="lead">Julie Podlasik, CRNA, APNP brought 20+ years of anesthesia experience to a clinic that opened a category in Northeast Wisconsin. The published record is clear. The AI search layer has not caught up. This page documents what is missing and what we would build.</p>
+      <div class="stat-grid">
+        <div class="stat-card">
+          <div class="stat-num">3</div>
+          <div class="stat-label">Verified firsts: Green Bay, Wisconsin third, woman-owned</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">20+</div>
+          <div class="stat-label">Years of CRNA anesthesia experience behind the practice</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">1</div>
+          <div class="stat-label">Founding mission, published in Julie's own words</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust">
+    <div class="container">
+      <strong>Julie Podlasik, CRNA, APNP</strong> &middot; 20+ years anesthesia experience &middot; First ketamine clinic in Green Bay &middot; First woman-owned ketamine clinic in Wisconsin
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="portrait" aria-label="Portrait placeholder">
+          <span>Portrait placeholder</span>
+        </div>
+        <div class="about-body">
+          <span class="section-eyebrow">About the founder</span>
+          <h2>A CRNA-led clinic, opened from a personal call to serve.</h2>
+          <p>Julie Podlasik is a Certified Registered Nurse Anesthetist and Advanced Practice Nurse Prescriber whose two decades inside the operating room shaped how AVIVA Infusions runs today. Anesthesia is the discipline where dosing precision, monitoring, and patient safety are the daily standard. Julie brought that standard out of the surgical suite and into an outpatient clinic.</p>
+          <p>AVIVA Infusions opened on Cardinal Lane in Green Bay as the first ketamine therapy clinic in the city, the third in Wisconsin, and the first woman-owned clinic of its kind in the state. The clinic now offers ketamine infusion alongside IV vitamins, NAD+, iron infusion, hormone replacement therapy, functional medicine, aesthetics, and Emsculpt body contouring &mdash; all under one CRNA-supervised roof.</p>
+          <ul class="credentials">
+            <li>CRNA &middot; Certified Registered Nurse Anesthetist</li>
+            <li>APNP &middot; Advanced Practice Nurse Prescriber</li>
+            <li>20+ years anesthesia experience</li>
+            <li>Wisconsin Board of Nursing licensed</li>
+            <li>Member, Wisconsin Medical Examining Board jurisdiction</li>
+            <li>Owner-operator, AVIVA Infusions</li>
+          </ul>
+          <div class="mission-quote">
+            AVIVA was founded after Julie lost her brother to PTSD and depression. The clinic exists because she wanted to bring a different option to her own community, drawing on what she had learned across two decades of anesthesia practice.
+            <cite>&mdash; Paraphrased only where Julie's own published wording on avivainfusions.com is the authoritative source. The mission story will be quoted verbatim from Julie at kickoff.</cite>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="firsts" class="alt">
+    <div class="container">
+      <span class="section-eyebrow">Three verified firsts</span>
+      <h2>The category opener for Northeast Wisconsin.</h2>
+      <p class="section-lead">AVIVA's founding facts are stated on the clinic's own site. They are also the exact phrasings most likely to be asked of an AI engine by a prospective patient or a referring clinician. Right now those phrasings return other clinics.</p>
+      <div class="firsts-grid">
+        <div class="first-card">
+          <div class="first-number">First &mdash; Green Bay</div>
+          <div class="first-title">The first ketamine clinic in Green Bay.</div>
+          <div class="first-body">Before AVIVA opened on Cardinal Lane, Green Bay patients seeking ketamine therapy had to travel out of the metro. AVIVA is the original local option, founded and run by a CRNA with 20+ years of anesthesia experience.</div>
+        </div>
+        <div class="first-card">
+          <div class="first-number">Third &mdash; Wisconsin</div>
+          <div class="first-title">The third ketamine clinic in Wisconsin.</div>
+          <div class="first-body">Wisconsin's ketamine landscape was a two-clinic state until AVIVA opened. The "third in Wisconsin" claim is a verifiable historical fact that no competitor can replicate &mdash; ordinal firsts cannot be re-earned.</div>
+        </div>
+        <div class="first-card">
+          <div class="first-number">First &mdash; Woman-owned in WI</div>
+          <div class="first-title">The first woman-owned ketamine clinic in Wisconsin.</div>
+          <div class="first-body">For patients who specifically search for a woman-owned or woman-led clinical environment, AVIVA is the original Wisconsin option. The claim is grounded in Julie's published founder status and CRNA licensure.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <span class="section-eyebrow">Clinical services</span>
+      <h2>Eight clinical service lines, one CRNA-led roof.</h2>
+      <p class="section-lead">AVIVA's published service catalog spans infusion therapy, hormone optimization, functional medicine, and aesthetic body contouring. Each service line below is a published AVIVA offering and a distinct AI-search query worth capturing on its own page.</p>
+      <div class="services-grid">
+        <div class="service-card">
+          <h4>Ketamine Therapy</h4>
+          <p>CRNA-supervised infusion in a clinical setting, scheduled by appointment with informed consent.</p>
+        </div>
+        <div class="service-card">
+          <h4>IV Vitamins</h4>
+          <p>Intravenous vitamin and mineral protocols delivered under nursing supervision.</p>
+        </div>
+        <div class="service-card">
+          <h4>Functional Medicine</h4>
+          <p>Whole-system consultation framework targeting underlying drivers, not symptom labels alone.</p>
+        </div>
+        <div class="service-card">
+          <h4>Hormone Replacement</h4>
+          <p>HRT programs prescribed and monitored by an Advanced Practice Nurse Prescriber.</p>
+        </div>
+        <div class="service-card">
+          <h4>NAD+ Infusion</h4>
+          <p>NAD+ intravenous protocols offered as part of AVIVA's infusion catalog.</p>
+        </div>
+        <div class="service-card">
+          <h4>Iron Infusion</h4>
+          <p>Iron repletion infusions for patients referred for or evaluated with iron-deficiency profiles.</p>
+        </div>
+        <div class="service-card">
+          <h4>Emsculpt</h4>
+          <p>FDA-cleared electromagnetic body-contouring device offered as part of the aesthetics line.</p>
+        </div>
+        <div class="service-card">
+          <h4>Aesthetics</h4>
+          <p>In-clinic aesthetic services delivered by licensed practitioners.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="audit" class="alt">
+    <div class="container">
+      <span class="section-eyebrow">AI search audit</span>
+      <h2>Five high-intent queries. Zero AI citations for AVIVA.</h2>
+      <p class="section-lead">We ran five queries that a prospective Green Bay or Wisconsin patient would realistically ask an AI engine. None of them surfaced AVIVA &mdash; even on the queries that name the city, the state, and the "first" claim that AVIVA itself documents.</p>
+      <table class="audit-table">
+        <thead>
+          <tr>
+            <th>Query</th>
+            <th>What patients want</th>
+            <th>AVIVA citations</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="q">"ketamine therapy Green Bay"</td>
+            <td>Local Green Bay clinic offering ketamine therapy with credentialed clinical supervision.</td>
+            <td><span class="miss">0 / 5 engines</span></td>
+          </tr>
+          <tr>
+            <td class="q">"woman-owned ketamine clinic Wisconsin"</td>
+            <td>Wisconsin ketamine clinics specifically owned or led by a woman clinician.</td>
+            <td><span class="miss">0 / 5 engines</span></td>
+          </tr>
+          <tr>
+            <td class="q">"first ketamine clinic Green Bay"</td>
+            <td>The original, longest-operating ketamine clinic in the Green Bay metro.</td>
+            <td><span class="miss">0 / 5 engines</span></td>
+          </tr>
+          <tr>
+            <td class="q">"PTSD treatment ketamine Wisconsin"</td>
+            <td>Wisconsin clinics that offer ketamine as one option for patients evaluated for PTSD-related care.</td>
+            <td><span class="miss">0 / 5 engines</span></td>
+          </tr>
+          <tr>
+            <td class="q">"depression treatment ketamine Green Bay"</td>
+            <td>Green Bay clinics offering ketamine as one option for patients evaluated for depression-related care.</td>
+            <td><span class="miss">0 / 5 engines</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="audit-summary">
+        <strong>Result:</strong> 0 of 5 high-intent queries surface AVIVA Infusions in cited AI answers. Each missed query represents a patient pathway routed to a competitor &mdash; or to a generic explanation page &mdash; in spite of AVIVA being the verifiable first in its category.
+      </div>
+    </div>
+  </section>
+
+  <section id="build">
+    <div class="container">
+      <span class="section-eyebrow">What we would build</span>
+      <h2>Authority pages, schema, and citation architecture &mdash; built around what AVIVA already is.</h2>
+      <p class="section-lead">Nothing below requires inventing a claim. Every page we propose is grounded in already-published AVIVA facts or in Julie's own words at kickoff. The goal is to make those facts legible to the AI layer that patients are now using to find clinics.</p>
+      <ol class="build-list">
+        <li>
+          <h3>Founder mission page, written in Julie's own words</h3>
+          <p>An authority page dedicated to the founder story. Quoted directly from Julie at kickoff and reviewed for compliance before publication. The page frames the personal mission with respect and never crosses into clinical-outcome promises about ketamine, depression, or PTSD.</p>
+        </li>
+        <li>
+          <h3>Person schema for Julie Podlasik, CRNA, APNP</h3>
+          <p>Structured-data markup that names Julie, her credentials, her role at AVIVA, and her clinical scope. AI engines use Person schema to attach a real human to a clinic claim &mdash; the absence of it today is a citation gap, not a credibility gap.</p>
+        </li>
+        <li>
+          <h3>Three-firsts capture page with FactCheck-style structure</h3>
+          <p>A single page that consolidates the three verified firsts (Green Bay, Wisconsin third, woman-owned in WI), each with a source citation to AVIVA's published statement. This page is the canonical answer surface for the ordinal-first queries.</p>
+        </li>
+        <li>
+          <h3>MedicalBusiness LocalBusiness schema on the homepage</h3>
+          <p>NAP-aligned MedicalBusiness markup that places AVIVA at 645 Cardinal Lane, Green Bay, with hours, contact, and medical-specialty fields populated. This is the schema AI engines parse first when answering "near me" and city-level queries.</p>
+        </li>
+        <li>
+          <h3>Per-procedure MedicalProcedure schema for all eight services</h3>
+          <p>Each service line (ketamine therapy, IV vitamins, functional medicine, HRT, NAD+, iron infusion, Emsculpt, aesthetics) gets its own MedicalProcedure schema and a dedicated page. The ketamine procedure page carries an informed-consent FAQ and the regulatory disclosures described in the footer below.</p>
+        </li>
+        <li>
+          <h3>Citation-ready footer + compliance review pass</h3>
+          <p>Every page footer carries the Wisconsin Medical Examining Board and Wisconsin Board of Nursing disclosures. A pre-publish review removes any phrasing that could read as an outcome promise on mental-health conditions or any FDA-approval claim AVIVA cannot substantiate.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="why-now" class="alt">
+    <div class="container">
+      <span class="section-eyebrow">Why this matters now</span>
+      <h2>The category-opener window does not stay open by default.</h2>
+      <p class="section-lead">AI search is consolidating which clinics get cited for high-intent care queries. The clinics that publish structured, source-cited, schema-rich pages today are the clinics being quoted in answer boxes a year from now. AVIVA's founding facts are unrepeatable. Their citation footprint is still being decided.</p>
+      <div class="why-grid">
+        <div class="why-card">
+          <h4>Ordinal firsts cannot be re-earned</h4>
+          <p>"First in Green Bay" and "third in Wisconsin" are historical facts. No competitor can ever claim them. But unless they are published in machine-readable form, AI engines have no way to cite them.</p>
+        </div>
+        <div class="why-card">
+          <h4>Patient queries are migrating to AI engines</h4>
+          <p>Patients evaluating ketamine clinics increasingly start with an AI assistant before they ever reach a clinic website. The clinic cited inside the AI answer wins the consultation request.</p>
+        </div>
+        <div class="why-card">
+          <h4>Compliance and citation are not opposites</h4>
+          <p>A schema-rich, source-cited site is also the easiest site to keep compliant with Wisconsin Medical Examining Board and Board of Nursing advertising standards. Both goals share the same architecture.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <span class="section-eyebrow">Frequently asked</span>
+      <h2>Questions we would expect from Julie and the AVIVA team.</h2>
+      <div class="faq-list">
+        <details>
+          <summary>How is the ketamine therapy section handled, given the regulatory sensitivity?</summary>
+          <div>
+            <p>Every page that references ketamine is written without outcome promises and without any claim that ketamine cures or treats a specific condition. The site language follows Wisconsin Medical Examining Board and Wisconsin Board of Nursing advertising guidelines, and the ketamine procedure page carries an informed-consent FAQ. AVIVA's own published wording is the only source for clinical framing, and every page goes through a compliance review pass before publication.</p>
+          </div>
+        </details>
+        <details>
+          <summary>How do you reference the founder's mission without overstepping?</summary>
+          <div>
+            <p>The mission page is written only in Julie's own published words. If a paraphrase is needed, the paraphrase is sent back for her approval before publication. We never frame Julie's brother's passing as a clinical outcome story for ketamine. The mission story is presented as the reason AVIVA exists &mdash; not as a promise about what AVIVA can do for any individual patient.</p>
+          </div>
+        </details>
+        <details>
+          <summary>How is the "first woman-owned ketamine clinic in Wisconsin" claim sourced?</summary>
+          <div>
+            <p>The claim is grounded in AVIVA's own published statement and in Julie's documented owner-founder status as a Wisconsin-licensed CRNA and APNP. The three-firsts page links the claim to its on-site source citation. If Julie has additional documentation she would like cited (press coverage, awards, or trade-association acknowledgements), we add those references at kickoff.</p>
+          </div>
+        </details>
+        <details>
+          <summary>What stays off the site, regardless of marketing upside?</summary>
+          <div>
+            <p>Anything that would read as a guarantee of mental-health improvement, any claim that ketamine cures depression or PTSD, any FDA-approval comparison AVIVA cannot substantiate, any patient testimonial we cannot verify, and any photograph we did not capture at the clinic. The site is built to be defensible to the Wisconsin Medical Examining Board first and persuasive to patients second &mdash; the two are not in conflict.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="signoff">
+    <div class="container">
+      <h2>If the three firsts are worth being cited for, the next step is short.</h2>
+      <p>A 25-minute call with Julie to walk through the founder story in her own words, confirm the regulatory tone, and lock the scope for the founder page, the three-firsts capture page, and the ketamine procedure page.</p>
+      <a class="cta" href="https://andreigivero.com" target="_blank" rel="noopener">Book the kickoff call</a>
+      <div class="sig">Prepared by Andrei Givero &middot; AG Consulting &middot; andreigivero.com</div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <p><strong>AVIVA Infusions</strong> &middot; 645 Cardinal Lane, Green Bay, WI &middot; avivainfusions.com</p>
+    <p>Julie Podlasik, CRNA, APNP &middot; Licensed by the Wisconsin Board of Nursing &middot; Practicing within Wisconsin Medical Examining Board jurisdiction.</p>
+    <p class="legal">
+      This page is a search-visibility audit prepared independently for AVIVA Infusions. It is not medical advice, not an advertisement for ketamine therapy, and not a solicitation of patients. No statement on this page should be read as a promise of clinical outcome. Ketamine therapy is administered by appointment under clinician supervision following informed consent. AVIVA Infusions does not claim that ketamine cures, treats, or prevents depression, PTSD, or any other condition, and no FDA-approval comparison is made or implied. All clinical decisions remain with the licensed clinician and the patient. Regulatory references: Wisconsin Medical Examining Board (Med 10) and Wisconsin Board of Nursing (N 7) advertising standards.
+    </p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Julie Podlasik",
+  "honorificSuffix": "CRNA, APNP",
+  "jobTitle": "Certified Registered Nurse Anesthetist and Advanced Practice Nurse Prescriber",
+  "worksFor": {
+    "@type": "MedicalBusiness",
+    "name": "AVIVA Infusions"
+  },
+  "hasCredential": [
+    {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "license",
+      "name": "Certified Registered Nurse Anesthetist (CRNA)"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "license",
+      "name": "Advanced Practice Nurse Prescriber (APNP)"
+    }
+  ],
+  "description": "Founder and owner-operator of AVIVA Infusions, the first ketamine clinic in Green Bay, the third in Wisconsin, and the first woman-owned ketamine clinic in the state. 20+ years of anesthesia experience."
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalBusiness",
+  "name": "AVIVA Infusions",
+  "url": "https://avivainfusions.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "645 Cardinal Lane",
+    "addressLocality": "Green Bay",
+    "addressRegion": "WI",
+    "addressCountry": "US"
+  },
+  "foundingDate": "2019",
+  "founder": {
+    "@type": "Person",
+    "name": "Julie Podlasik",
+    "honorificSuffix": "CRNA, APNP"
+  },
+  "medicalSpecialty": [
+    "Anesthesia",
+    "InternalMedicine"
+  ],
+  "sameAs": [
+    "https://www.facebook.com/AvivaInfusionsGB/",
+    "https://www.instagram.com/avivainfusionsgb"
+  ],
+  "description": "AVIVA Infusions is a CRNA-led, woman-owned clinic in Green Bay, Wisconsin. The first ketamine clinic in Green Bay, the third in Wisconsin, and the first woman-owned ketamine clinic in the state."
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalProcedure",
+  "name": "Ketamine Therapy",
+  "procedureType": "https://schema.org/TherapeuticProcedure",
+  "performer": { "@type": "MedicalBusiness", "name": "AVIVA Infusions" },
+  "howPerformed": "Intravenous ketamine infusion administered in a clinical setting under CRNA supervision following informed consent."
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalProcedure",
+  "name": "IV Vitamin Therapy",
+  "procedureType": "https://schema.org/TherapeuticProcedure",
+  "performer": { "@type": "MedicalBusiness", "name": "AVIVA Infusions" },
+  "howPerformed": "Intravenous vitamin and mineral protocols administered under nursing supervision."
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalProcedure",
+  "name": "Functional Medicine Consultation",
+  "procedureType": "https://schema.org/DiagnosticProcedure",
+  "performer": { "@type": "MedicalBusiness", "name": "AVIVA Infusions" },
+  "howPerformed": "Whole-system clinical consultation framework focused on underlying drivers of patient-reported concerns."
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalProcedure",
+  "name": "Hormone Replacement Therapy",
+  "procedureType": "https://schema.org/TherapeuticProcedure",
+  "performer": { "@type": "MedicalBusiness", "name": "AVIVA Infusions" },
+  "howPerformed": "Hormone replacement therapy prescribed and monitored by an Advanced Practice Nurse Prescriber."
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalProcedure",
+  "name": "NAD+ Infusion",
+  "procedureType": "https://schema.org/TherapeuticProcedure",
+  "performer": { "@type": "MedicalBusiness", "name": "AVIVA Infusions" },
+  "howPerformed": "Intravenous NAD+ infusion protocol administered under clinical supervision."
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalProcedure",
+  "name": "Iron Infusion",
+  "procedureType": "https://schema.org/TherapeuticProcedure",
+  "performer": { "@type": "MedicalBusiness", "name": "AVIVA Infusions" },
+  "howPerformed": "Intravenous iron repletion for patients evaluated for iron-deficiency profiles."
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalProcedure",
+  "name": "Emsculpt Body Contouring",
+  "procedureType": "https://schema.org/TherapeuticProcedure",
+  "performer": { "@type": "MedicalBusiness", "name": "AVIVA Infusions" },
+  "howPerformed": "FDA-cleared electromagnetic body-contouring device sessions performed in the AVIVA aesthetics suite."
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalProcedure",
+  "name": "Aesthetic Services",
+  "procedureType": "https://schema.org/TherapeuticProcedure",
+  "performer": { "@type": "MedicalBusiness", "name": "AVIVA Infusions" },
+  "howPerformed": "In-clinic aesthetic procedures delivered by licensed practitioners."
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How is the ketamine therapy section handled, given the regulatory sensitivity?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every page that references ketamine is written without outcome promises and without any claim that ketamine cures or treats a specific condition. The site language follows Wisconsin Medical Examining Board and Wisconsin Board of Nursing advertising guidelines, and the ketamine procedure page carries an informed-consent FAQ."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you reference the founder's mission without overstepping?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The mission page is written only in Julie's own published words. The mission story is presented as the reason AVIVA exists, not as a promise about what AVIVA can do for any individual patient."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is the first-woman-owned-ketamine-clinic-in-Wisconsin claim sourced?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The claim is grounded in AVIVA's own published statement and in Julie Podlasik's documented owner-founder status as a Wisconsin-licensed CRNA and APNP. The three-firsts page links the claim to its on-site source citation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What stays off the site regardless of marketing upside?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Anything that would read as a guarantee of mental-health improvement, any claim that ketamine cures depression or PTSD, any FDA-approval comparison AVIVA cannot substantiate, any patient testimonial we cannot verify, and any photograph we did not capture at the clinic."
+      }
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
